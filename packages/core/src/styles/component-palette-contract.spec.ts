@@ -27,7 +27,7 @@ const packageSourceRoots = readdirSync(packagesRoot, { withFileTypes: true })
 const colorStyleFiles = packageSourceRoots.flatMap(collectCssFiles);
 const canonicalColorStyleFiles = [
   ...collectCssFiles(stylesRoot),
-  ...collectCssFiles(resolve(packagesRoot, 'layouts/src')),
+  ...collectCssFiles(resolve(packagesRoot, 'vueforge-layouts/src')),
 ];
 const rawColorLiteralAllowlist = new Map<string, Readonly<Record<string, number>>>([
   [
