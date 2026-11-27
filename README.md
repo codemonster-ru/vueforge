@@ -1,9 +1,8 @@
 # VueForge
 
-**Status: Sunset.** This is the retained VueForge product line, no longer under active
-development. It has been superseded by [CodeMonster UI](https://github.com/codemonster-ru/ui) —
-the multiplatform successor, with the same canonical DOM rendered by both a Vue adapter and an
-Annabel Razor (PHP) adapter.
+**Status: Archived.** VueForge is the former CodeMonster Vue component library. Its successor,
+[CodeMonster UI](https://github.com/codemonster-ru/ui), supports Vue 3 and server-rendered HTML
+with shared styles and design tokens.
 
 Existing applications may continue to install and use these packages under their existing
 versions. No new features, no new components, no new platform support will be added here. Security
@@ -11,10 +10,10 @@ fixes are evaluated case by case; feature requests and non-critical bugs will no
 
 ## New projects
 
-Use [`@codemonster-ru/ui-vue`](https://github.com/codemonster-ru/ui) and its siblings instead —
-they cover the equivalent surface, plus layouts, a theme subsystem, and icons, on both Vue and PHP.
-See the [migration guide](https://github.com/codemonster-ru/ui/blob/main/docs/vueforge-to-codemonster-ui.md)
-for the mapping from each VueForge package and component to its CodeMonster UI counterpart.
+Use [`@codemonster-ru/ui-vue`](https://github.com/codemonster-ru/ui) for Vue 3. The
+[migration guide](https://github.com/codemonster-ru/ui/blob/main/docs/migrate-from-vueforge.md)
+shows where to find replacement components, layouts, and developer tools. The Composer adapter
+for Annabel Razor is available from [CodeMonster UI for Annabel Razor](https://github.com/codemonster-ru/ui-razor).
 
 ## Packages
 
@@ -36,3 +35,10 @@ This repository was extracted from [`codemonster-ru/ui`](https://github.com/code
 (`vueforge-layouts`, `vueforge-icons`) were renamed shortly before the extraction to free their
 names for CodeMonster UI's own packages; their history here starts at the rename, and their fuller
 history remains in `codemonster-ru/ui`'s own git log.
+
+## Support
+
+See [contributing](./CONTRIBUTING.md) for the active successor repositories.
+Report suspected vulnerabilities through the [security policy](./SECURITY.md).
+
+Licensed under the [MIT License](LICENSE).
